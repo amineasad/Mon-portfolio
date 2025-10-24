@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ingénierie Financière</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Navigation fixe -->
+<nav class="navbar">
+    <div class="nav-icons">
+        <!-- Home -->
+        <a href="#home" class="nav-btn active">
+            <span class="icon">🏠</span>
+        </a>
+        
+        <!-- À propos -->
+        <a href="#about" class="nav-btn">
+            <span class="icon">👤</span>
+        </a>
+        
+        <!-- Expérience - NOUVEAU -->
+        <a href="#experience" class="nav-btn">
+            <span class="icon">💼</span>
+        </a>
+        
+        <!-- Compétences -->
+        <a href="#skills" class="nav-btn">
+            <span class="icon">💻</span>
+        </a>
+        
+        <!-- Projets -->
+        <a href="#projects" class="nav-btn">
+            <span class="icon">📁</span>
+        </a>
+        
+        <!-- Contact -->
+        <a href="#contact" class="nav-btn">
+            <span class="icon">📧</span>
+        </a>
+        
+        <!-- Langue -->
+        <button class="nav-btn" id="lang-toggle">
+            <span class="icon-text">FR</span>
+        </button>
+        
+        <!-- Thème -->
+        <button class="nav-btn" id="theme-toggle">
+            <span class="icon">🌙</span>
+        </button>
+    </div>
+</nav>
+
+   <!-- Section 1: Hero / Accueil -->
+<section id="home" class="section hero-section">
+    <div class="container">
+        <div class="hero-grid">
+            <!-- Contenu texte à gauche -->
+            <div class="hero-content">
+                <!-- Animation de salutation -->
+                <div class="greeting-wrapper">
+                    <span class="greeting-text">Salut, je suis</span>
+                    <h1 class="name-animated">Med Amine Hamrouni</h1>
+                </div>
+                
+                <!-- Titre principal -->
+                <h2 class="hero-title">
+                    Étudiant en Ingénierie Informatique Financière,
+                    <br>
+                    
+                </h2>
+                
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">Me Contacter</a>
+                    <a href="#projects" class="btn btn-secondary">Voir Mon Travail</a>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Faire Défiler</span>
+                    <div class="arrow-down">↓</div>
+                </div>
+            </div>
+
+            <!-- Image à droite -->
+            <div class="hero-image">
+                <div class="profile-circle">
+                    <img src="images/photo-profil.jpg" alt="Photo de profil">
+                </div>
+                
+                <!-- Icônes flottantes -->
+                <div class="floating-icon icon-globe">🌍</div>
+                <div class="floating-icon icon-code">💻</div>
+                <div class="floating-icon icon-database">🗄️</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 2: À Propos -->
+<section id="about" class="section about-section">
+    <div class="container">
+        <h2 class="section-title">À propos de moi</h2>
+        
+        <div class="about-container">
+            <!-- Contenu texte à gauche -->
+            <div class="about-text-content">
+                <p class="about-paragraph">
+                    Étudiant en 5ème année d'ingénierie financière, passionné par la technologie, la 
+                    finance et l'actuariat. Je cherche un stage de fin d'études afin de mettre en 
+                    pratique mes connaissances en technologies full-stack, en modélisation de 
+                    données, en finance et en assurance.
+                </p>
+                
+                <p class="about-paragraph">
+                    Mon parcours m'a permis d'acquérir une expertise en développement 
+                    d'applications web, en gestion de bases de données et en analyse de données 
+                    financières. Je suis particulièrement intéressé par l'innovation technologique 
+                    dans le secteur financier.
+                </p>
+                
+              
+            </div>
+            
+            <!-- Cards à droite -->
+            <div class="about-cards">
+                <!-- Card 1: Code Propre -->
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Code Propre</h3>
+                    <p class="card-description">
+                        Écrire du code maintenable, efficace et bien structuré en 
+                        suivant les meilleures pratiques.
+                    </p>
+                </div>
+                
+                <!-- Card 2: Tech & Finance -->
+                <div class="about-card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23"></line>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Tech & Finance</h3>
+                    <p class="card-description">
+                        Combiner la technologie moderne avec les domaines 
+                        de l'assurance et de la finance pour des solutions innovantes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Section 3: Expérience Professionnelle -->
+<section id="experience" class="section experience-section">
+    <div class="container">
+        <h2 class="section-title">Expérience Professionnelle</h2>
+        
+        <div class="timeline">
+          <!-- Expérience Stage ESPRIT -->
+<div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+        <!-- Logo ESPRIT -->
+        <div class="company-logo">
+            <img src="images/logo-esprit.png" alt="ESPRIT">
+        </div>
+        
+        <div class="timeline-date">2025 - Stage</div>
+        <h3 class="timeline-title">Stage d'été</h3>
+        <h4 class="timeline-company">ESPRIT - École Supérieure Privée d'Ingénierie et de Technologies</h4>
+        <p class="timeline-description">
+            Développement d'une application web de réponse automatique à des questions liées à l'employabilité 
+            avec Spring Boot, Angular et PostgreSQL. Implémentation d'un système intelligent de traitement 
+            des requêtes pour accompagner les étudiants dans leur recherche d'emploi.
+        </p>
+        <div class="timeline-tags">
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Angular</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">REST API</span>
+            <span class="tag">NLP</span>
+        </div>
+    </div>
+</div>
+
+           <!-- Expérience 2 : Stage d'été ST2I -->
+<div class="timeline-item">
+    <div class="timeline-dot"></div>
+    <div class="timeline-content">
+        <!-- Logo ST2I -->
+        <div class="company-logo">
+            <img src="images/logo-st2i.png" alt="ST2I">
+        </div>
+        
+        <div class="timeline-date">2024 - Stage d'été</div>
+        <h3 class="timeline-title">Développeur Full-Stack</h3>
+        <h4 class="timeline-company">ST2I - Société de Services Informatiques</h4>
+        <p class="timeline-description">
+            Développement d'une application de gestion des ressources humaines et des congés des employés 
+            avec Angular, Spring Boot et PostgreSQL. Mise en place d'un système complet de gestion des demandes 
+            de congés, suivi des absences et génération de rapports pour le département RH.
+        </p>
+        <div class="timeline-tags">
+            <span class="tag">Angular</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">REST API</span>
+            <span class="tag">TypeScript</span>
+        </div>
+    </div>
+</div>
+<!--
+            <!-- Expérience 3 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date"><!-- Date --></div>
+                    <h3 class="timeline-title"><!-- Titre du poste --></h3>
+                    <h4 class="timeline-company"><!-- Nom entreprise --></h4>
+                    <p class="timeline-description">
+                        <!-- Description -->
+                    </p>
+                    <div class="timeline-tags">
+                        <span class="tag"><!-- Tech 1 --></span>
+                        <span class="tag"><!-- Tech 2 --></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Expérience 4 -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date"><!-- Date --></div>
+                    <h3 class="timeline-title"><!-- Titre du poste --></h3>
+                    <h4 class="timeline-company"><!-- Nom entreprise --></h4>
+                    <p class="timeline-description">
+                        <!-- Description -->
+                    </p>
+                    <div class="timeline-tags">
+                        <span class="tag"><!-- Tech 1 --></span>
+                        <span class="tag"><!-- Tech 2 --></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+-->
+   <!-- Section Compétences -->
+<section id="skills" class="section skills-section">
+    <div class="container">
+        <h2 class="section-title">Compétences</h2>
+        
+        <!-- Onglets de filtrage -->
+        <div class="skills-tabs">
+            <button class="tab-btn active" data-category="all">
+                <span class="tab-icon">⚡</span> Toutes
+            </button>
+            <button class="tab-btn" data-category="ia-llm">
+                <span class="tab-icon">🤖</span> IA & LLM
+            </button>
+            <button class="tab-btn" data-category="backend">
+                <span class="tab-icon">⚙️</span> Backend
+            </button>
+            <button class="tab-btn" data-category="frontend">
+                <span class="tab-icon">💻</span> Frontend
+            </button>
+            <button class="tab-btn" data-category="database">
+                <span class="tab-icon">🗄️</span> Bases de données
+            </button>
+            <button class="tab-btn" data-category="devops">
+                <span class="tab-icon">🛠️</span> Outils & DevOps
+            </button>
+            <button class="tab-btn" data-category="data">
+                <span class="tab-icon">📊</span> Analyse de données
+            </button>
+        </div>
+        
+        <!-- Cartes de compétences -->
+        <div class="skills-cards-grid">
+            
+            <!-- IA & LLM -->
+            <div class="skill-card" data-category="ia-llm">
+                <div class="skill-card-icon">
+                    <span>🤖</span>
+                </div>
+                <h3 class="skill-card-title">CrewAI</h3>
+                <p class="skill-card-description">Framework multi-agents pour orchestrer des agents IA autonomes</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 85%"></div>
+                    <span class="level-text">85%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="ia-llm">
+                <div class="skill-card-icon">
+                    <span>🤖</span>
+                </div>
+                <h3 class="skill-card-title">Prompt Engineering</h3>
+                <p class="skill-card-description">Conception et optimisation de prompts pour LLMs (GPT, Claude)</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 90%"></div>
+                    <span class="level-text">90%</span>
+                </div>
+            </div>
+            
+            
+            
+            <div class="skill-card" data-category="ia-llm">
+                <div class="skill-card-icon">
+                    <span>📚</span>
+                </div>
+                <h3 class="skill-card-title">Vector Databases (Qdrant)</h3>
+                <p class="skill-card-description">Bases de données vectorielles pour recherche sémantique</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 75%"></div>
+                    <span class="level-text">75%</span>
+                </div>
+            </div>
+            
+            <!-- Backend -->
+            <div class="skill-card" data-category="backend">
+                <div class="skill-card-icon">
+                    <span>🐍</span>
+                </div>
+                <h3 class="skill-card-title">Python</h3>
+                <p class="skill-card-description">Développement backend, scripts, data science</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 92%"></div>
+                    <span class="level-text">92%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="backend">
+                <div class="skill-card-icon">
+                    <span>🍃</span>
+                </div>
+                <h3 class="skill-card-title">Spring Boot</h3>
+                <p class="skill-card-description">Framework Java pour applications enterprise</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 85%"></div>
+                    <span class="level-text">85%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="backend">
+                <div class="skill-card-icon">
+                    <span>⚡</span>
+                </div>
+                <h3 class="skill-card-title">FastAPI</h3>
+                <p class="skill-card-description">Framework Python moderne pour APIs performantes</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 88%"></div>
+                    <span class="level-text">88%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="backend">
+                <div class="skill-card-icon">
+                    <span>🟢</span>
+                </div>
+                <h3 class="skill-card-title">Node.js</h3>
+                <p class="skill-card-description">Runtime JavaScript côté serveur</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 78%"></div>
+                    <span class="level-text">78%</span>
+                </div>
+            </div>
+            
+            <!-- Frontend -->
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-card-icon">
+                    <span>⚛️</span>
+                </div>
+                <h3 class="skill-card-title">Angular</h3>
+                <p class="skill-card-description">Framework frontend pour applications web complexes</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 87%"></div>
+                    <span class="level-text">87%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-card-icon">
+                    <span>⚛️</span>
+                </div>
+                <h3 class="skill-card-title">React</h3>
+                <p class="skill-card-description">Bibliothèque JavaScript pour interfaces utilisateur</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 82%"></div>
+                    <span class="level-text">82%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-card-icon">
+                    <span>💅</span>
+                </div>
+                <h3 class="skill-card-title">HTML/CSS/JavaScript</h3>
+                <p class="skill-card-description">Fondamentaux du développement web</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 90%"></div>
+                    <span class="level-text">90%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="frontend">
+                <div class="skill-card-icon">
+                    <span>🎨</span>
+                </div>
+                <h3 class="skill-card-title">TypeScript</h3>
+                <p class="skill-card-description">JavaScript typé pour applications robustes</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 85%"></div>
+                    <span class="level-text">85%</span>
+                </div>
+            </div>
+            
+            <!-- Bases de données -->
+            <div class="skill-card" data-category="database">
+                <div class="skill-card-icon">
+                    <span>🐘</span>
+                </div>
+                <h3 class="skill-card-title">PostgreSQL</h3>
+                <p class="skill-card-description">Base de données relationnelle avancée</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 88%"></div>
+                    <span class="level-text">88%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="database">
+                <div class="skill-card-icon">
+                    <span>🍃</span>
+                </div>
+                <h3 class="skill-card-title">MongoDB</h3>
+                <p class="skill-card-description">Base de données NoSQL orientée documents</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 80%"></div>
+                    <span class="level-text">80%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="database">
+                <div class="skill-card-icon">
+                    <span>🔥</span>
+                </div>
+                <h3 class="skill-card-title">SQL / MySQL</h3>
+                <p class="skill-card-description">Langage de requêtes et bases relationnelles</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 90%"></div>
+                    <span class="level-text">90%</span>
+                </div>
+            </div>
+            
+            <!-- DevOps & Outils -->
+            <div class="skill-card" data-category="devops">
+                <div class="skill-card-icon">
+                    <span>🐙</span>
+                </div>
+                <h3 class="skill-card-title">Git & GitHub</h3>
+                <p class="skill-card-description">Contrôle de version et collaboration</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 85%"></div>
+                    <span class="level-text">85%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="devops">
+                <div class="skill-card-icon">
+                    <span>🐳</span>
+                </div>
+                <h3 class="skill-card-title">Docker</h3>
+                <p class="skill-card-description">Conteneurisation d'applications</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 82%"></div>
+                    <span class="level-text">82%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="devops">
+                <div class="skill-card-icon">
+                    <span>🔧</span>
+                </div>
+                <h3 class="skill-card-title">REST API</h3>
+                <p class="skill-card-description">Conception et développement d'APIs</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 90%"></div>
+                    <span class="level-text">90%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="devops">
+                <div class="skill-card-icon">
+                    <span>🔐</span>
+                </div>
+                <h3 class="skill-card-title">JWT & OAuth</h3>
+                <p class="skill-card-description">Authentification et sécurité</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 85%"></div>
+                    <span class="level-text">85%</span>
+                </div>
+            </div>
+            
+            <!-- Analyse de données -->
+            <div class="skill-card" data-category="data">
+                <div class="skill-card-icon">
+                    <span>🐼</span>
+                </div>
+                <h3 class="skill-card-title">Pandas & NumPy</h3>
+                <p class="skill-card-description">Manipulation et analyse de données Python</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 92%"></div>
+                    <span class="level-text">92%</span>
+                </div>
+            </div>
+            
+            <div class="skill-card" data-category="data">
+                <div class="skill-card-icon">
+                    <span>📊</span>
+                </div>
+                <h3 class="skill-card-title">Plotly & Matplotlib</h3>
+                <p class="skill-card-description">Visualisation de données interactives</p>
+                <div class="skill-level">
+                    <div class="level-bar" style="--level: 88%"></div>
+                    <span class="level-text">88%</span>
+                </div>
+            </div>
+            
+            
+            
+        </div>
+    </div>
+</section>
+
+   <!-- Section 4: Projets -->
+<section id="projects" class="section projects-section">
+    <div class="container">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="projects-grid">
+            
+            <!-- Projet 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project1.jpg" alt="Projet 1">
+                    <div class="project-overlay">
+                        <button class="project-link" onclick="openModal('modal1')">
+                            Voir le projet
+                        </button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Application Micro assurance</h3>
+                    <p>Module utilisateur pour application de micro-assurance</p>
+                    <div class="project-tags">
+                        <span class="tag">Angular</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projet 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/project2.jpg" alt="Projet 2">
+                    <div class="project-overlay">
+                        <button class="project-link" onclick="openModal('modal2')">
+                            Voir le projet
+                        </button>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>Plateforme Employabilité - ESPRIT</h3>
+                    <p>Application web de réponse automatique aux questions liées à l'employabilité</p>
+                    <div class="project-tags">
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">Angular</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">LLaMA</span>
+
+                    </div>
+                </div>
+            </div>
+</section>
+<!-- MODALS POUR CHAQUE PROJET -->
+
+<!-- Modal Projet 1 -->
+<div id="modal1" class="project-modal">
+    <div class="modal-content">
+        <span class="modal-close" onclick="closeModal('modal1')">&times;</span>
+        
+        <div class="modal-header">
+            <h2>Application Micro assurance</h2>
+            <p>Module utilisateur pour application de micro-assurance</p>
+        </div>
+        
+        <div class="modal-body">
+            <!-- Galerie d'images -->
+            <div class="gallery-container">
+                <div class="gallery-main">
+                    <img id="mainImg1" src="images/project1.jpg" alt="Capture principale">
+                    <div class="gallery-nav">
+                        <button class="gallery-btn prev" onclick="changeImage('modal1', -1)">❮</button>
+                        <button class="gallery-btn next" onclick="changeImage('modal1', 1)">❯</button>
+                    </div>
+                </div>
+                
+                <div class="gallery-thumbnails">
+                    <img src="images/project1.jpg" onclick="selectImage('modal1', 0)" class="active">
+                    <img src="images/project1-screen2.jpg" onclick="selectImage('modal1', 1)">
+                    <img src="images/project1-screen3.jpg" onclick="selectImage('modal1', 2)">
+                    <img src="images/project1-screen4.jpg" onclick="selectImage('modal1', 3)">
+                </div>
+            </div>
+            
+            <!-- Description détaillée -->
+            <div class="project-details">
+                <h3>À propos du projet</h3>
+                <p>
+                    Application web de micro-assurance développée permettant la gestion des utilisateurs, des contrats, des prêts , des risques et des sinistres. Le projet vise à offrir une plateforme complète et sécurisée pour le suivi et l’administration des services de micro-assurance.
+                </p>
+                
+                <h3>Fonctionnalités principales</h3>
+                <ul>
+                    <li>Gestion des utilisateurs</li>
+                    <li>Gestion des contrats</li>
+                    <li>Gestion des prêts</li>
+                    <li>Gestion des risques</li>
+                    <li>Interface web sécurisée et responsive</li>
+                </ul>
+                
+                <h3>Technologies utilisées</h3>
+                <div class="tech-stack">
+                    <span class="tech-item">Angular </span>
+                    <span class="tech-item">Spring Boot </span>
+                    <span class="tech-item">MySQL</span>
+                    <span class="tech-item">Flask</span>
+                    <span class="tech-item">JWT</span>
+                </div>
+                
+                <div class="project-links">
+                    <a href="https://github.com/ton-username/projet1" target="_blank" class="btn btn-primary">
+                        <span>💻</span> Voir sur GitHub
+                    </a>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Projet 2 -->
+<div id="modal2" class="project-modal">
+    <div class="modal-content">
+        <span class="modal-close" onclick="closeModal('modal2')">&times;</span>
+        
+        <div class="modal-header">
+            <h2>Plateforme Employabilité - ESPRIT</h2>
+            <p>Système de réponse automatique aux questions sur l'emploi</p>
+        </div>
+        
+        <div class="modal-body">
+            <div class="gallery-container">
+                <div class="gallery-main">
+                    <img id="mainImg2" src="images/project2-screen1.jpg" alt="Capture principale">
+                    <div class="gallery-nav">
+                        <button class="gallery-btn prev" onclick="changeImage('modal2', -1)">❮</button>
+                        <button class="gallery-btn next" onclick="changeImage('modal2', 1)">❯</button>
+                    </div>
+                </div>
+                
+                <div class="gallery-thumbnails">
+                    <img src="images/project2-screen1.jpg" onclick="selectImage('modal2', 0)" class="active">
+                    <img src="images/project2-screen2.jpg" onclick="selectImage('modal2', 1)">
+                    <img src="images/project2-screen3.jpg" onclick="selectImage('modal2', 2)">
+                    <img src="images/project2-screen4.jpg" onclick="selectImage('modal2', 3)">
+                </div>
+            </div>
+            
+            <div class="project-details">
+                <h3>À propos du projet</h3>
+                <p>
+                    Plateforme intelligente développée dans le cadre de mon stage d'été à ESPRIT. 
+                    L'application utilise le traitement du langage naturel pour répondre automatiquement 
+                    aux questions des étudiants concernant l'employabilité.
+                </p>
+                
+                <h3>Fonctionnalités principales</h3>
+                <ul>
+                    <li>Chatbot intelligent avec traitement NLP</li>
+                    <li>Base de connaissances sur les métiers et compétences</li>
+                    <li>Recommandations personnalisées de formations</li>
+                    <li>Analyse de CV et suggestions d'amélioration</li>
+                    <li>Statistiques et tableaux de bord</li>
+                </ul>
+                
+                <h3>Technologies utilisées</h3>
+                <div class="tech-stack">
+                    <span class="tech-item">Spring Boot</span>
+                    <span class="tech-item">Angular</span>
+                    <span class="tech-item">MySQL</span>
+                    <span class="tech-item">Python NLP</span>
+                    <span class="tech-item">LLama</span>
+                </div>
+                
+                <div class="project-links">
+                    <a href="#" target="_blank" class="btn btn-primary">
+                        <span>💻</span> Voir sur GitHub
+                    </a>
+                                   </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Section 5: Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <div class="contact-grid">
+                <!-- Formulaire -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>aminehamrouni8@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+216 25 186 104</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Tunis, Tunisie</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Réseaux sociaux -->
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/amine-hamrouni-b485862a2" class="social-link" target="_blank">
+                            <span>🔗</span> LinkedIn
+                        </a>
+                        <a href="https://github.com/amineasad" class="social-link" target="_blank">
+                            <span>💻</span> GitHub
+                        </a>
+                        <a href="https://www.facebook.com/amine.hamrouni.5" class="social-link" target="_blank">
+                            <span>📘</span> Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Portfolio Ingénierie Financière. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
